@@ -13,9 +13,9 @@ jobs:
     uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e54accd4d2753bddebc7a485cad6f6ca73ec6df5
     with:
       repository: igor-kortchemski/forest-correlations
-      commit: '5ea0f5548b7c5d8f7d8232939b2a28691fe693d9'
+      commit: '44cb4121aca1031932982aed7d6b3426ac37c440'
       pipeline_commit: 'e54accd4d2753bddebc7a485cad6f6ca73ec6df5'
-      request_id: '1092bd8b92ac'
+      request_id: 'c08c29a3bd91'
       mode: full
       execution_profile: palomar-standard-v1
       options: '{"comparator_config_path":"comparator.json","authorization_relationship":"I am a responsible author or maintainer"}'
