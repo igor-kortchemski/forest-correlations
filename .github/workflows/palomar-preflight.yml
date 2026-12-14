@@ -1,0 +1,21 @@
+name: Palomar mechanical preflight
+
+on:
+  push:
+    branches: [palomar-preflight]
+
+permissions:
+  contents: read
+
+jobs:
+  palomar-preflight:
+    if: ${{ github.event.repository.private == false }}
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e54accd4d2753bddebc7a485cad6f6ca73ec6df5
+    with:
+      repository: igor-kortchemski/forest-correlations
+      commit: '51af509b03b76c66c669dd1b39312a3dc8f1e03d'
+      pipeline_commit: 'e54accd4d2753bddebc7a485cad6f6ca73ec6df5'
+      request_id: 'ec7b2327ed5a'
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"comparator_config_path":"comparator.json","authorization_relationship":"I am a responsible author or maintainer"}'
